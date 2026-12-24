@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/ext-apps": "2.0.4",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@helms-ai/mcp-kit": "0.2.0",
     "@helms-ai/okf": "0.1.4",
     "react": "19.3.1",
